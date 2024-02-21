@@ -25,3 +25,15 @@
 ## Software Information 
   - The Change Log is maintained in an Excel Spreadsheet ---> _[Change Log](https://1drv.ms/x/s!AgxS9zvthONXjDiuUOadz2wrW7BV)_
   - **OS**: Ubuntu 20.04 LTS _next upgrade - November of 2026_
+  - **Container**: Docker 25.0.3 build 4debf41
+  - **1Password**: op 2.24.0
+  - **GitHub**: gh 2.4.0+dfsg1
+  - **Shell**: ZSH
+  - **VIM Plugins**: vim-plug, nerdtree, vim-airline, vim-airline-themes, auto-pairs, nerdcommenter, indentLine, vim-colors-solarized
+
+## Security Software
+  - Vultr Cloud Firewall
+  - Uncomplicated Firewall (UFW) 0.36.1
+
+## System Performance Software
+  - tuned 2.15.04
