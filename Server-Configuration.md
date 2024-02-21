@@ -9,3 +9,19 @@
   - **Members' Portal**: A secure and private platform, akin to a personalized version of a "Discord" server, for members to connect, share, and support each other's growth journeys.
 
   Additionally, the server is configured with a focus on privacy, security, and scalability, ensuring that as our brotherhood grows, the infrastructure can seamlessly scale to meet increasing demands while maintaining high standards of data integrity and member privacy. The server configuration documentation will detail the technical specifications, setup procedures, and best practices necessary to maintain and enhance this vital infrastructure, with the goal of creating a robust and reliable online hub that supports the community's current and future needs, positioning The House of Magnum at the forefront of personal and professional development.
+
+## Server Hosting Information
+
+  - **Cloud Computing Host Service**: Vultr.com 
+  - **CPU**: Quad Core
+  - **Memory**: 16G RAM
+  - **Storage**: SSD 80 GB NVMe
+  - **Network**: multi Gb/s
+  - **Server Name**: House-of-Magnum-LA
+  - **IP Address**: 66.42.105.42
+  - **VPC Los Angeles**: 10.5.112.0/20
+  - **VPC Atlanta**: 10.6.112.0/20
+  
+## Software Information 
+  - The Change Log is maintained in an Excel Spreadsheet ---> _[Change Log](https://1drv.ms/x/s!AgxS9zvthONXjDiuUOadz2wrW7BV)_
+  - **OS**: Ubuntu 20.04 LTS _next upgrade - November of 2026_
